@@ -1,0 +1,234 @@
+package firstjavaprog;
+
+public class basicsjava {
+
+	public static void main(String[] args) {
+		int a= 10;
+		int b =20;
+		int c= 5;
+		c++;
+		
+		System.out.println(a+b);
+		System.out.println(a-b);
+		System.out.println(a*b);
+		System.out.println(a%b);
+		System.out.println(a+1);
+		System.out.println(a-1);
+		System.out.println(c);
+		c--;
+		System.out.println(c);
+		
+		int d= 2;
+		int e= d++;                    //POST INCREMENT BAAD ME PAYMENT OR ASSIGN
+		System.out.println(d);         //1.E=2     2.D=D+1 NOWO/P--  D=3 & E=2
+		System.out.println(e);
+		 
+		int f= 3;
+		int g= ++f;                  //PRE INCREMENT
+		System.out.println(f);       //  1.F++ THEN G=4 & F=4
+		System.out.println(g);
+		
+		int n1,n2,n3,n4;
+		n1=n2=n3=n4=10;
+		System.out.println(n1+" "+n2+" "+n3+" "+n4);
+		n1=n1+5;
+		System.out.println(n1);
+
+		n2+=5;   //n2 =n2+5 = 10+5 
+		System.out.println(n2);
+
+		n2-=5;
+		System.out.println(n2);
+
+		n2*=5;
+		System.out.println(n2);
+
+		n2%=5;
+		System.out.println(n2);
+
+		                                        
+		int x= 10;int y= 20;
+		boolean z1,z2;
+		z1= x==y;
+		System.out.println(z1);
+        z2 = x>y;
+		System.out.println(z2);
+		                                     //AND if any statement false all false
+        int age =18;
+        int reqage=60;
+       // age>18 && reqage<60;
+		System.out.println(age==reqage &&  age<reqage && age>reqage);    //FALSE as 2 stat is false
+		System.out.println(age==reqage ||  age<reqage || age>reqage);   //TRUE  as 1 stat  is true
+		System.out.println(!true);                                     //NOT TRUE = FALSE
+		
+		
+		
+if (age<=18)
+		{
+			System.out.println("age is legal");
+
+		}
+		else 
+		{
+			System.out.println("age is illigeal");
+
+		}
+age++;
+if (age<=18)
+{
+	System.out.println("age is legal");
+
+}
+else 
+{
+	System.out.println("age is illigeal");
+
+}
+
+
+                                      age=40;
+if (age>=18 && age < 60 )                              // TRUE && TRUE= TRUE
+{
+	System.out.println("age is legal");              //terminate here only
+
+}
+else if (age>=60)
+{
+	
+	System.out.println("age is over");
+
+}
+else
+{
+	System.out.println("age is illegal");
+	}
+
+
+
+
+
+if (age>=18 && age < 60 )                     //NESTED (IF)- (ELSE IF) (ELSE) statement         
+{
+	if (age>=20 && age < 30 )   
+	
+	System.out.println("age is young");              
+
+}
+else if (age>=60)
+{
+	
+	System.out.println("age is old");
+
+}
+else if (age<18)
+{
+	System.out.println("age is kid");
+	}
+else
+          {
+	System.out.println("invalid age");
+		
+}
+		
+                      //TERNARY OPERATOR = if statement ? (print a): (print b);
+
+int p=10;
+int q=20;
+int r=(p<q)?p:q;      //condition?TRUE:FALSE
+System.out.println(r); //TRUE GIVES 10=P
+
+		 int s=30;
+		 int num=(p<q)?(p<s?p:q):(q<s?q:s);
+		 System.out.println(num);     // nested = USED TO REDUCE IF ELSE CODE STATEMENT
+		 
+		 
+		 //SWITCH CASES WITH BREAK
+		 int number=100;
+		 
+		 switch(number)
+		 {
+		 
+		 case 000:System.out.println("case1");
+		 break;                                      //break STOP OTHER CASES
+		 case 100:System.out.println("case2");
+		 break;
+		 case 200:System.out.println("case3");
+		 break;
+		 default:System.out.println("default");
+		 
+		 
+		 }
+		 
+		 //LOOPS = PRINT REPEATED OUTPUT
+		 
+		 for (int i=0;i<10;i++)
+		 {
+		 
+		System.out.println("^");
+		 }
+		 int i=0;                       //INTILAIZE I
+		 
+		 while (i<10)                  //CONDITION
+		 {
+				System.out.println("*");
+				i++;                          //INCREASE 5 TIMES PRINT
+
+		 }
+		 
+		 int m=0;
+		 
+		 do                                //FIRST DO WITHOUT CHECKING CONDITION
+		 {
+				System.out.println("_");
+				m++;
+
+		 }
+            while (m<10);                //6 TIMES PRINT
+		 
+		 
+		 // NESTED LOOPS 
+		 
+		 int k=5;
+		 for(int i1=0;i1<k;i1++)                  //PRINT OMOMOMOMOM 5 TIMES
+		 {
+			 for(int j=0;j<k;j++)                 //       OMOMOMOMOMOM
+			 {
+					System.out.print(" OM ");            //PRINT IN SAME LINE
+					
+			 }
+				System.out.println("");            //NEXT LINE PRINT 
+
+		 }
+		 
+		 //PATTERN 
+                                                                       //    jth col	  k-1 column 
+		 int k1=5;                                              // ith row|--------------
+		 for(int i1=0;i1<k1;i1++)                                   ////  |  OM OM OM OM OM
+		 {                                                       //  //   |  OM          OM
+			 for(int j=0;j<k1;j++)                                //k-1row
+			 {
+				 if(i1==0||j==0||i1==k1-1||j==k1-1)            
+				 {
+					System.out.print(" OM ");            
+				 }
+				 else
+				 {
+					 System.out.print(" ");
+				 }
+			 }
+				System.out.println("");           
+
+		 }
+		 
+		 
+		 
+			 
+
+
+
+
+        
+
+	}
+
+}
